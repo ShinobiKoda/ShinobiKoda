@@ -20,7 +20,7 @@ I help startups validate ideas and small businesses scale by delivering high-per
 </table>
 
 ## 📫 Let's Connect!  
-- 🌐 [Portfolio](https://sir-p.tech)  
+- 🌐 [Portfolio](https://sir-p.codes)  
 - 📩 [Email Me](mailto:sirp2804@gmail.com)  
 - 💬 Let's talk about **frontend, UI/UX, or your next project!**  
 
